@@ -9,6 +9,7 @@ Tetronimo:
 	* Recovery: Up. Spinning T that propels upward. Does set knockback.
 
 Rex (Banchor):
+
 	* Neutral: Simple stab. Can be aimed orthogonally.
 
 	* Smash: Side/Up. Stabs, then twists the sword twice. The stab and first twist do set knockback.
@@ -28,6 +29,7 @@ Fox (SSBO):
 	* Recovery: Up. Same as SSBO, but the first part does flinching damage.
 
 Pac-Man:
+
 	* Neutral: Bites three times. The first two deal flinching damage.
 
 	* Smash: Side/Up. Same as SSBU.
@@ -37,6 +39,7 @@ Pac-Man:
 	* Recovery: Side/Up. Similar to SSBU, but only five Pac-Dots and no Power Pellet. They don't have hitboxes, and can only spawn orthogonally from each other.
 
 Snake:
+
 	* Neutral: Extends similar to Tetronimo's, but can be aimed orthogonally.
 
 	* Smash: Side/Up. Similar to Neutral, but extends much farther and does mode damage.
@@ -46,6 +49,7 @@ Snake:
 	* Recovery: Side/Up. Similar to Pac-Man's, but only 3 apples, which spawn father away from each other.
 
 Gemini:
+
 	* Neutral: Swipe with a knife. Can be aimed orthogonally.
 
 	* Smash: Forward/Up. Shotgun blast with little range, but heavy knockback and damage.
@@ -55,6 +59,7 @@ Gemini:
 	* Recovery: Fires a chaingun down, propelling himself upward.
 
 Oiram:
+
 	* Neutral: Kicks as if kicking a shell. High knockback, low damage.
 
 	* Smash: Down. Spins the Tanooki tail around. Hitbox lasts for a while.
@@ -64,6 +69,7 @@ Oiram:
 	* Recovery: Spins a few times with the Tanooki suit. Each spin has a hitbox and propels Oiram upward.
 
 Stickman (Axioman, Tag, Portal Returns):
+
 	* Neutral: Drops a box with his current velocity that despawns after a few seconds. It's strength is determined by it's velocity.
 
 	* Smash: Up. Presses a button on the ground, causing a block to rise out of the ground. Similar to Bayonetta's up smash.
@@ -73,6 +79,7 @@ Stickman (Axioman, Tag, Portal Returns):
 	* Recovery: Neutral. A portal is created on the ground directly below you, replacing any previous portal. If there is already a portal, you will be teleported to it, even if a new portal is not made.
 
 Megaman (83):
+
 	* Neutral: Plasma Cannon. Shoots a pellet of plasma with small damage, knockback, and cooldown. Can be aimed orthogonally.
 
 	* Smash: Side/Up. Swearing Scream. Swears loudly. Massive hitbox, but low damage for a smash attack.
@@ -82,6 +89,7 @@ Megaman (83):
 	* Recovery: Side. Bill charge. Transforms into a ball of energy and moves fairly far. Has full invincibility, but doesn't stop for anything and puts you into freefall.
 
 Thrasher:
+
 	* Neutral: A simple kick.
 
 	* Smash: Side. A strong punch. Comes out fairly quickly.
@@ -91,6 +99,7 @@ Thrasher:
 	* Recovery: Side. Speeds across the screen similar to how the enemy approaches you in TI-Thrash. Stops when you hit something or get hit. Has a weak flinching hitbox.
 
 Reuben:
+
 	* Neutral: A simple sword slash. Can be aimed orthogonally.
 
 	* Smash: Side. Throws a bottle of Fire. Similar to Simon Belmont's holy water, but more damage and knockback, and only one hit.
@@ -100,6 +109,7 @@ Reuben:
 	* Recovery: Upward slash similar to Marth's up special.
 
 Sword (Swords 1&2):
+
 	* Neutral: A small upward stab in jump mode. A small horizontal stab in attack mode.
 
 	* Smash: Up/Side. A strong upward stab in jump mode. A strong horizontal stab in attack mode.
