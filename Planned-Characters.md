@@ -1,7 +1,10 @@
 Tetronimo:
 	* Neutral: Horizontal L/J.
+
 	* Smash: Down Charge as vertical I, release as horizontal I.
+
 	* Special: O that smashes down fast. Similar to Kirby's Down Special in SSBU.
+
 	* Recovery: Up. Spinning T that propels upward. Does set knockback.
 
 Rex (Banchor):
