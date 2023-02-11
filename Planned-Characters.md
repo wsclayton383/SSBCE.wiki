@@ -29,7 +29,7 @@ Fox (SSBO):
 
 	* Smash: Up. Same as SSBO.
 
-	* Special: Same as SSBO, but travels farther than Up Special and actually has a hitbox.
+	* Special: Same as SSBU.
 
 	* Recovery: Up. Same as SSBO, but the first part does flinching damage.
 
