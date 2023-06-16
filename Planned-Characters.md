@@ -89,11 +89,11 @@ Megaman (83):
 
 	* Smash: Side/Up. Swearing Scream. Swears loudly. Massive hitbox, but low damage for a smash attack.
 
-	* Special: Shoots a random projectile (anchor, stamp, splinter, badge, or milk), that do varying amounts of damage and knockback.
+	* Special: Shoots a projectile, cycling between anchor, stamp, splinter, badge, and milk, doing varying amounts of damage and knockback.
 
 	* Recovery: Side. Bill charge. Transforms into a ball of energy and moves fairly far. Has full invincibility, but doesn't stop for anything and puts you into freefall.
 
-Thrasher:
+Thrasher (TI-Thrash):
 
 	* Neutral: A simple kick.
 
@@ -123,4 +123,24 @@ Sword (Swords 1&2):
 
 	* Recovery: Spawns a bounce pad that can be angled diagonally. It can be used by anyone until it disappears after a few seconds. While a bounce pad is active a new one cannot be created.
 
-New characters will be announced as their movesets are completed.
+Alexis Belmont (Castlevania: Prelude to Chaos):
+
+	* Neutral: Attack with the chain whip.
+
+	* Smash: Down. Throws a bottle of holy water at the ground, which explodes on impact. Similar to Simon Belmont's holy water, but only one hit.
+
+	* Special: Throws a dagger forward.
+
+	* Recovery: Up. Holds up a crystal to spawn a small semisolid block. It can be used by anyone until it disappears after a few seconds. While a block is active a new one cannot be created.
+
+Swordfighter:
+
+	* Neutral: Strong but slow downward slash. Less start lag immediately after a dodge.
+
+	* Smash: Side. Body slam. No knockback but lots of hitstun.
+
+	* Special: Down. Parry an incoming attack. Doesn't automatically counterattack.
+
+	* Recovery: If an enemy is nearby, teleport to it and attack.
+
+New characters will be added as their movesets are completed.
