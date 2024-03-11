@@ -10,6 +10,25 @@ Tetronimo:
 
 	* Recovery: Up. Spinning T that propels upward. Does set knockback.
 
+Oiram:
+
+	* Neutral: Kicks as if kicking a shell. High knockback, low damage.
+
+	* Smash: Down. Spins the Tanooki tail around. Hitbox lasts for a while.
+
+	* Special: Throws a fireball.
+
+	* Recovery: Spins a few times with the Tanooki suit. Each spin has a hitbox and propels Oiram upward.
+
+Fox (SSBO):
+
+	* Neutral: Same as SSBO.
+
+	* Smash: Up. Same as SSBO.
+
+	* Special: Same as SSBU.
+
+	* Recovery: Up. Same as SSBO, but the first part does flinching damage.
 
 TODO:
 
@@ -22,16 +41,6 @@ Rex (Banchor):
 	* Special: Uses Ring of Thunder to smash the sword down, creating a small explosion of lightning. The sword itself is a hitbox that does set knockback, leading into the powerful explosion. Very slow, but very powerful.
 
 	* Recovery: Up. Uses Winged Boots to propel upward very far. Hitbox is his whole body, but is only active for a short time after launch.
-
-Fox (SSBO):
-
-	* Neutral: Same as SSBO.
-
-	* Smash: Up. Same as SSBO.
-
-	* Special: Same as SSBU.
-
-	* Recovery: Up. Same as SSBO, but the first part does flinching damage.
 
 Pac-Man:
 
@@ -62,16 +71,6 @@ Gemini:
 	* Special: Hitscan pistol that deals 1-2% and no knockback. Can be aimed orthogonally.
 
 	* Recovery: Fires a chaingun down, propelling himself upward.
-
-Oiram:
-
-	* Neutral: Kicks as if kicking a shell. High knockback, low damage.
-
-	* Smash: Down. Spins the Tanooki tail around. Hitbox lasts for a while.
-
-	* Special: Throws a fireball that despawns after hitting something.
-
-	* Recovery: Spins a few times with the Tanooki suit. Each spin has a hitbox and propels Oiram upward.
 
 Stickman (Axioman, Tag, Portal Returns):
 
