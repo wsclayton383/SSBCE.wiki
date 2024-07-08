@@ -122,7 +122,7 @@ Sword (Swords 1&2):
 
 	* Recovery: Spawns a bounce pad that can be angled diagonally. It can be used by anyone until it disappears after a few seconds. While a bounce pad is active a new one cannot be created.
 
-Alexis Belmont (Castlevania: Prelude to Chaos):
+Alexis Belmont (Castlevania: Prelude of Chaos):
 
 	* Neutral: Attack with the chain whip.
 
